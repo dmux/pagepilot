@@ -132,6 +132,13 @@ If you'd like, I can add example code showing how to integrate an external embed
 
 ## 🚀 Release Notes
 
+### 0.0.9 (2026-02-17)
+
+- **🔒 Security:** Updated dependencies to remediate high/moderate advisories in runtime packages (including `axios`, `webpack`, `glob`, and `js-yaml` update paths).
+- **🛡️ Audit:** `npm audit --omit=dev` reports **0 vulnerabilities** for production dependencies.
+- **🧪 Dev Tooling:** Remaining advisories are low severity and limited to test-only transitive dependencies (`mocha`/`diff`).
+- **📦 Maintenance:** Refreshed lockfile with the latest compatible versions under current semver ranges.
+
 ### 0.0.6 (2025-10-28)
 
 - **✨ Feature:** Added `/docs clear` command to remove all documentation sources at once
