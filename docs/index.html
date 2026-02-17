@@ -412,6 +412,58 @@
         </p>
       </div>
       <div class="mt-8 space-y-8">
+        <!-- Version 0.0.9 -->
+        <div
+          class="border border-zinc-200 dark:border-zinc-800 rounded-2xl p-6"
+        >
+          <div class="flex items-center gap-3 mb-4">
+            <span
+              class="inline-flex items-center px-3 py-1 rounded-full text-xs font-medium bg-emerald-100 text-emerald-800 dark:bg-emerald-900 dark:text-emerald-200"
+            >
+              v0.0.9
+            </span>
+            <span class="text-sm text-zinc-500 dark:text-zinc-400"
+              >2026-02-17</span
+            >
+          </div>
+          <div class="space-y-3 text-sm">
+            <div class="flex items-start gap-3">
+              <span class="text-red-500 font-semibold">🔒 Security:</span>
+              <span
+                >Updated dependencies to remediate high/moderate advisories in
+                runtime packages, including <code>axios</code>,
+                <code>webpack</code>, <code>glob</code>, and
+                <code>js-yaml</code> update paths.</span
+              >
+            </div>
+            <div class="flex items-start gap-3">
+              <span class="text-teal-500 font-semibold">🛡️ Audit:</span>
+              <span
+                ><code>npm audit --omit=dev</code> reports
+                <strong>0 vulnerabilities</strong> for production
+                dependencies.</span
+              >
+            </div>
+            <div class="flex items-start gap-3">
+              <span class="text-amber-500 font-semibold"
+                >🧪 Dev Tooling:</span
+              >
+              <span
+                >Remaining advisories are low severity and limited to test-only
+                transitive dependencies (<code>mocha</code>/<code>diff</code
+                >).</span
+              >
+            </div>
+            <div class="flex items-start gap-3">
+              <span class="text-indigo-500 font-semibold">📦 Maintenance:</span>
+              <span
+                >Refreshed lockfile with the latest compatible versions under
+                current semver ranges.</span
+              >
+            </div>
+          </div>
+        </div>
+
         <!-- Version 0.0.8 -->
         <div
           class="border border-zinc-200 dark:border-zinc-800 rounded-2xl p-6"
